@@ -1,0 +1,1 @@
+# manufacturing-agentic-ai-system
